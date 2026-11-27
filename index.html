@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Create Your Post</h2>
+
+        <textarea id="postInput" placeholder="Enter your post"></textarea>
+
+        <div class="toolbar">
+
+            <div class="group">
+                <input oninput="changeSize()" class="size" type="number" placeholder="Font size" min="8" max="72">
+            </div>
+
+            <div class="group">
+                <button onclick="align('left')">Left</button>
+                <button onclick="align('center')">Center</button>
+                <button onclick="align('right')">Right</button>
+            </div>
+
+            <div class="group">
+                <button onclick="bold()">B</button>
+                <button>I</button>
+            </div>
+
+            <div class="group">
+                <input oninput="changeColor()" class="color" type="color" title="Choose text color">
+            </div>
+
+        </div>
+
+        <button class="post-btn" onclick="createPost()">POST</button>
+
+        <div class="output">
+            <p>your text will show here...</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
